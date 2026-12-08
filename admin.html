@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>لوحة تحكم الموقع</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<header class="adm-head">
+  <h1>لوحة تحكم الموقع</h1>
+  <ol class="steps">
+    <li>عدّلي اللينكات والفيديوهات هنا.</li>
+    <li>دوسي <b>تنزيل config.js</b>.</li>
+    <li>حطي الملف في فولدر الموقع جوه <code dir="ltr">js/</code> مكان القديم، وارفعي الموقع.</li>
+  </ol>
+  <p class="note">الصفحة دي للتجهيز بس: مفيش حاجة بتتغير في الموقع إلا لما تستبدلي الملف وترفعيه. وأفضل متبقيهاش على النت، افتحيها من الفولدر على جهازك.</p>
+</header>
+
+<main>
+
+  <section class="card" id="sec-drive">
+    <h2>لينكات Google Drive</h2>
+    <p class="hint">لينك واحد لكل براند. لو سبتيه فاضي، زرار "View work" بتاعه مش بيظهر.</p>
+    <div class="fields" id="drive-fields"></div>
+  </section>
+
+  <section class="card" id="sec-videos">
+    <h2>الفيديوهات</h2>
+    <p class="hint">
+      الأنواع المدعومة: يوتيوب، تيك توك (اللينك الكامل)، ريلز إنستجرام (حساب عام)، فيسبوك، ملف فيديو من درايف (المشاركة Anyone with the link)، أو لينك mp4 مباشر.
+      الخانة المتروكة تلقائي بتختار المقاس المناسب لوحدها.
+    </p>
+    <div id="video-groups"></div>
+  </section>
+
+  <section class="card" id="sec-contact">
+    <h2>التواصل</h2>
+    <div class="fields">
+      <label>الإيميل<input id="f-email" type="email" dir="ltr"></label>
+      <label>رقم الواتساب <small>(كود الدولة والرقم، أرقام بس: 201556668122)</small><input id="f-whatsapp" type="text" inputmode="numeric" dir="ltr"></label>
+      <label>LinkedIn<input id="f-linkedin" type="url" dir="ltr" placeholder="https://"></label>
+      <label>Instagram<input id="f-instagram" type="url" dir="ltr" placeholder="https://"></label>
+      <label>Behance<input id="f-behance" type="url" dir="ltr" placeholder="https://"></label>
+    </div>
+  </section>
+
+  <details class="card" id="sec-plans">
+    <summary><h2>صور خطط المحتوى (اختياري)</h2></summary>
+    <p class="hint">مسار صورة جوه فولدر الموقع، مثلاً <code dir="ltr">assets/img/finesse-plan.webp</code>. سيبيه فاضي عشان مفيش صورة تظهر.</p>
+    <div class="fields" id="plan-fields"></div>
+  </details>
+
+  <details class="card" id="sec-code">
+    <summary><h2>الكود الناتج</h2></summary>
+    <textarea id="code" dir="ltr" readonly spellcheck="false"></textarea>
+  </details>
+
+</main>
+
+<div class="bar">
+  <span id="status" role="status">مفيش تعديلات</span>
+  <button type="button" class="btn ghost" id="copy">نسخ الكود</button>
+  <button type="button" class="btn" id="download">تنزيل config.js</button>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
